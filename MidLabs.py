@@ -25,7 +25,7 @@ if  choice == "1":
         adjective3 = input("Input an adjective:")
         sillyword = input("Input a silly word:")
 
-        print("\n Result \n")
+        print("\nResult\n")
 
         print("It was about ", number, " ", measureoftime, " ago when I arrived at the hospital in a ", modeoftransportation, ". The hospital is a/an ", adjective, " place, there are a lot of ", adjective2, " ", noun, " here. There are nurses here who have ", color, " ", partofthebody, ". If someone wants to come into my room I told them that they have to ", verb, " first. I’ve decorated my room with ", number2, " ", noun2, ". Today I talked to a doctor and they were wearing a ", noun3, " on their ", partofthebody2, ". I heard that all doctors ", verb, " ", noun4, " every day for breakfast. The most ", adjective3, " thing about being in the hospital is the ", sillyword, " ", noun, " ! ", sep = "" )
 
